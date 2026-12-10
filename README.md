@@ -1,3 +1,16 @@
+> [!IMPORTANT]
+> **Fuego Watch** is a project in progress, built on
+> [God's Eye View](https://github.com/bilawalsidhu/gods-eye-view) by Bilawal Sidhu (MIT licence).
+> It adds a Spanish-language view for disaster coordinators in communities near
+> **Volcán de Fuego, Guatemala**: what the volcano is doing, which way the ash is
+> heading, and which villages and ravines are at risk.
+>
+> **It is not an official warning system.** Follow CONRED and INSIVUMEH.
+> *No es un sistema oficial de alerta. Siga las indicaciones de CONRED y del INSIVUMEH.*
+>
+> Design: [docs/superpowers/specs/2026-12-10-fuego-watch-design.md](docs/superpowers/specs/2026-12-10-fuego-watch-design.md).
+> Everything below this box is the original God's Eye View README.
+
 <div align="center">
 
 # 🌐 God's Eye View
